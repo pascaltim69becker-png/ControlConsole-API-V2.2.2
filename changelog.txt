@@ -1,21 +1,92 @@
- ControlConsole API – Version 5.0 Changelog
+ 🇩🇪 DEUTSCH / GERMAN
+🚀 ControlConsole API – Version 6.0 Changelog
+🎬 1. Erweiterte 3D Intro-Animation
+• 4-teilige Start-Animation mit fließenden Overshoot-Skalierungen & Rotationen:
+◦ Willkommen bei ControlConsole API (in Rot #FF0055 & Grün #00FF73)
+◦ Version 6.0
+◦ Created by DEX MoDz (in Rot #FF0055 & Grün #00FF73)
+◦ Co Creator EviLLCFW (in Weiß #FFFFFF & Rot #FF0055)
 
-🎬 1. Standalone 10-Sekunden 3D Intro
-• Tiefschwarzes Intro: Startet beim Öffnen der App direkt vor dem Hauptbildschirm.
+🎨 2. Neues Design, Logos & Startseiten-Musik 
+• Tiefschwarzes 3D Cyber-Design: Interaktive Push & Float Touch-Effekte auf allen Buttons und Cards.
+• Überarbeiteter Home Screen: Mit dynamischem Matrix-Code Hintergrund.
+• Neues BO2 Vector-Logo: Gestochen scharfes Call of Duty: Black Ops II Logo im BO2 RTM Tool Screen.
+• Neuer Startseiten-Song: Der Song „Wir greifen nach den Sternen“ läuft ab sofort als Hintergrundmusik im Hauptmenü.
 
-📜 2. Intelligentes Update-Fenster (Einmalig pro Version)
-• Scrollbares Fenster: Zeigt alle neuen Features im tiefschwarzen Design (#000000) mit leuchtend rotem Neon-Rand.
-• Einmalige Anzeige: Nach dem Bestätigen mit „VERSTANDEN & STARTEN“ wird das Fenster abgespeichert und erscheint erst wieder, wenn ein neues Update (z. B. Version 5.1) installiert wird.
-🎵 3. Eigene YouTube Hintergrundmusik & Cyber Click Sounds
-• YouTube Hintergrundmusik: Dein Song (Adrenaline Rush Call of Duty: Black Ops 7 Main Theme) ist fest als bg_music.mp3 integriert und läuft in Dauerschleife im Hauptmenü.
-• Cyber Click Sound: Beim Antippen von Buttons ertönt ein hochmoderner Cyber-Klicksound.
-🖤 4. Tiefschwarzes 3D Cyberpunk Design (Black Buttons)
-• Schwarze Buttons & Cards (#000000): Alle Buttons, Eingabefelder und Cards besitzen tiefschwarze Hintergründe mit leuchtenden 2dp Neon-Rändern.
-• 3D Schwebe- & Touch-Effekte: Das PS3-Logo schwebt in 3D; Karten und Buttons reagieren auf Berührung mit einem elastischen 3D-Push-Bounce Effekt.
-• Matrix Hacker Rain: Binärer Code (100110...) fließt im Hintergrund durch und passt sich automatisch deiner gewählten Themenfarbe an.
-🌐 5. Vollständige Mehrsprachigkeit (DE / EN / FR)
-• Komplette Übersetzung aller Menüs, Buttons, Dialoge und des Info-Lauftextes in Deutsch (DE), Englisch (EN) und Französisch (FR).
-🛡️ 6. Bugfixes & Play Protect Optimierungen
-• Update-Prüfung gefixt: Der Update-Button ruft die Server-Version nun fehlerfrei ab.
-• Sicherheits-Optimierung: Unnötige Standort-Berechtigungen wurden entfernt und Speicherrechte optimiert, um Falschmeldungen von Google Play Protect zu verhindern.
-• MUSIK Button hinzugefügt AN - AUS
+🏷️ 3. BO2 Clan-Tag & Farbcode-Guide 
+• Clan-Tag Bugfix: Korrektur der Speicheradresse auf 0x026BDFB8 – der fehlerhafte "ROT 20.7" Calling-Card-Bug wurde damit vollständig behoben!
+• Voller Farbcode-Support: Unterstützung für 3arc, DEV sowie Farbcodes ^1 bis ^7.
+• Neuer roter Info-Button (i): Ein runder Button mit roter Kante öffnet eine Übersicht aller Farbcodes (^1 = Rot, ^2 = Grün, ^5 = Cyan etc.) und Clan-Tag Beispiele.
+
+📊 4. BO2 Stats, Prestige & Level Updates
+• Prestige 11 (Prestige Master): Prestige 11 wird in der Liste nun korrekt als Prestige 11 (Prestige Master) ausgewiesen.
+• Level 1 bis 55: Volle Unterstützung aller Ränge von Level 1 bis Level 55 ohne fehlende Bytes.
+• Temporäre Stat-Sperren 🔒:
+◦ Clan Tag, Score, Wins, Losses, Kills, Deaths, Headshots, Time und Tokens sind temporär mit einem roten Schloss-Symbol 🔒 und dem Hinweis "Vorübergehend gesperrt" versehen.
+◦ Beim Klick auf das Schloss öffnet sich ein Info-Fenster, dass diese Optionen in der nächsten Version überarbeitet freigeschaltet werden.
+◦ Name, Prestige (0–15) und Level (1–55) bleiben weiterhin voll funktionsfähig!
+
+🔔 5. Intelligentes Update-Fenster System
+• Nach jedem App-Update erscheint direkt nach dem Intro automatisch das Changelog-Fenster. Sobald auf „VERSTANDEN & STARTEN“ geklickt wurde, speichert die App dies und leitet dich künftig direkt zum Login weiter.
+
+🇬🇧 ENGLISH / ENGLISH
+🚀 ControlConsole API – Version 6.0 Changelog
+🎬 1. Expanded 3D Intro Animation 
+• 4-part startup animation with smooth overshoot scaling & rotations:
+◦ Welcome to ControlConsole API (in Red #FF0055 & Green #00FF73)
+◦ Version 6.0
+◦ Created by DEX MoDz (in Red #FF0055 & Green #00FF73)
+◦ Co Creator EviLLCFW (in White #FFFFFF & Red #FF0055)
+
+🎨 2. New Design, Logos & Home Screen Music
+• Deep Black 3D Cyber Design: Interactive push & float touch effects on all buttons and cards.
+• Revamped Home Screen: Featuring a dynamic Matrix Code Rain background.
+• New BO2 Vector Logo: Ultra-sharp Call of Duty: Black Ops II logo in the BO2 RTM Tool Screen.
+• New Home Screen Song: The song "Wir greifen nach den Sternen" is now playing as background music in the main menu.
+
+🏷️ 3. BO2 Clan Tag & Color Code Guide
+• Clan Tag Bugfix: Memory address corrected to 0x026BDFB8 – the broken "RED 20.7" calling card bug is completely resolved!
+• Full Color Code Support: Support for 3arc, DEV, and color codes ^1 through ^7.
+• New Red Info Button (i): A circular button with a red border opens a complete guide for all color codes (^1 = Red, ^2 = Green, ^5 = Cyan etc.) and clan tag examples.
+
+📊 4. BO2 Stats, Prestige & Level Updates
+• Prestige 11 (Prestige Master): Prestige 11 is now correctly listed as Prestige 11 (Prestige Master).
+• Level 1 to 55: Complete support for all ranks from Level 1 to Level 55 without missing bytes.
+• Temporary Stat Locks 🔒:
+◦ Clan Tag, Score, Wins, Losses, Kills, Deaths, Headshots, Time, and Tokens are temporarily locked with a red lock symbol 🔒 and the note "Temporarily locked".
+◦ Clicking on the lock opens an info dialog explaining that these options will be reworked and unlocked in the next version.
+◦ Name, Prestige (0–15), and Level (1–55) remain fully unlocked and functional!
+
+🔔 5. Smart Update Dialog System
+• After each app update, the Changelog dialog appears automatically after the intro. Once you click "UNDERSTOOD & START", the app saves this state and forwards you directly to the login screen on future launches.
+
+🇫🇷 FRANÇAIS / FRENCH
+🚀 ControlConsole API – Changelog Version 6.0
+🎬 1. Animation d'intro 3D étendue
+• Animation au démarrage en 4 parties avec échelles dynamiques et rotations :
+◦ Bienvenue sur ControlConsole API (en Rouge #FF0055 & Vert #00FF73)
+◦ Version 6.0
+◦ Created by DEX MoDz (en Rouge #FF0055 & Vert #00FF73)
+◦ Co Creator EviLLCFW (en Blanc #FFFFFF & Rouge #FF0055)
+
+🎨 2. Nouveau design, logos & musique d'accueil
+• Design Cyber 3D Noir Profond : Effets tactiles interactifs Push & Float sur tous les boutons et cartes.
+• Écran d'accueil repensé : Avec arrière-plan dynamique de pluie de code Matrix.
+• Nouveau Logo BO2 Vectoriel : Logo officiel Call of Duty: Black Ops II très net dans l'outil BO2 RTM.
+• Nouvelle musique d'accueil : La chanson « Wir greifen nach den Sternen » est désormais diffusée en arrière-plan dans le menu principal.
+
+🏷️ 3. Clan Tag BO2 & Guide de codes de couleur
+• Correction du Clan Tag : Adresse mémoire corrigée sur 0x026BDFB8 – le bug d'affichage de la carte de visite "ROUGE 20.7" est entièrement résolu !
+• Prise en charge complète des codes de couleur : Support pour 3arc, DEV et les codes ^1 à ^7.
+• Nouveau bouton d'info rouge (i) : Un bouton rond avec bordure rouge ouvre le guide complet de tous les codes de couleur (^1 = Rouge, ^2 = Vert, ^5 = Cyan etc.) et des exemples de Clan Tag.
+
+📊 4. Mises à jour des Stats, Prestige & Niveaux BO2
+• Prestige 11 (Prestige Master) : Le Prestige 11 est désormais correctement étiqueté comme Prestige 11 (Prestige Master).
+• Niveaux 1 à 55 : Prise en charge complète de tous les rênes du Niveau 1 au Niveau 55 sans octets manquants.
+• Verrouillages temporaires 🔒 :
+◦ Clan Tag, Score, Wins, Losses, Kills, Deaths, Headshots, Time et Tokens sont temporairement verrouillés avec un symbole de cadenas rouge 🔒 et la mention "Temporairement verrouillé".
+◦ Cliquer sur le cadenas ouvre un message d'information indiquant que ces options seront retravaillées et déverrouillées dans la prochaine version.
+◦ Nom, Prestige (0–15) et Niveau (1–55) restent entièrement déverrouillés et fonctionnels !
+
+🔔 5. Système de fenêtre de mise à jour intelligent
+• Après chaque mise à jour de l'application, la fenêtre du Changelog apparaît automatiquement après l'intro. Une fois que vous cliquez sur « COMPRIS & DÉMARRER », l'application enregistre cet état et vous redirige directement vers l'écran de connexion lors des futurs démarrages.

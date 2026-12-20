@@ -1,4 +1,4 @@
-VERSION PS3 V7.0 / Version PS4 Toolset V1.0 
+VERSION PS3 V7.0 / Version PS4 Toolset V1.1
 
 CHANGELOG
 Welcome to Konsole Changer!
